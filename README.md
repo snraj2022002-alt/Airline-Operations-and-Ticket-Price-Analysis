@@ -38,26 +38,28 @@ Detail the steps you took to make the data usable:
 
 ## 📊 Visualizations
           Passenger flight ticket ones book travel total details analysis in passengers knowledge give that.(ex.Source city to destination city and travel duration, Flight land and takeoff in STOPS or no more connect travel duration, Airline wish source city and destination city, flight ticket in seat class and travel duration wish ticket price)
-> **Tip:** <img width="774" height="439" alt="Final project DP2" src="https://github.com/user-attachments/assets/36c6adee-b01f-4c6b-8e83-ff4e885bc5fb" />
+> **Tip:** <img width="890" height="500" alt="Final project DP2" src="https://github.com/user-attachments/assets/ab2023bd-2aac-4129-9d7a-c8564c4e3191" />
 
-          Airlines in first priority passenger Secure before next for total revenue analysis. This analysis Airline wish, Flight travel way code wish, class wish, source city or destination city wish in one by one analysis Airline Revenue Report.
-> **Tip:** <img width="779" height="440" alt="Final project DP1" src="https://github.com/user-attachments/assets/ce0c72af-56d6-46ee-b4c6-cda541595021" />
+
+          Airlines in first priority passenger Secure before next for total revenue analysis. This analysis Airline, Flight travel way code, class, source city or destination city in one by one analysis Airline Revenue Report.
+> **Tip:**<img width="884" height="493" alt="Final project DP1" src="https://github.com/user-attachments/assets/606fc7a7-cf78-4e91-a1bc-eabe960f66c5" />
+
 
 ## 💡 Key Insights
 List your top 3–5 findings in bullet points.
 - **Insight 1:** Flight travel duration and class seat base on ticket price analysis.
 - **Insight 2:** Flight landing or takeoff STOPS vs Travel duration analysis.
-- **Insight 3:** Source city to Destination city wish flight travel duration.
-- **Insight 4:** Airline wish Source city and Destination city in analysis.
-- **Insight 5:** Source city, airline, flight travel way code, class this all one by one wis analysis from Airline Revenue.
-- **Insight 6:** Slicer in Airline wish, Source city wish, class wish, STOPS wish filtering this project analysis.
+- **Insight 3:** Source city to Destination city vs flight travel duration.
+- **Insight 4:** Airline vs Source city and Destination city in analysis.
+- **Insight 5:** Source city, airline, flight travel way code, class this all one by one vs analysis from Airline Revenue.
+- **Insight 6:** Slicer in Airline, Source city, class, STOPS filtering this project analysis.
 
 
 ## 🚀 Recommendations
 Translate your insights into actionable business advice.
 - Total revenue in highest of **vistara** airline highest revenue give that.
-- Source city wish **Mumbai** highest revenue give that.
-- Class wish economy class tickets highly ticket sale that, business class ticket low sale.but, business class highest revenue give it.
+- Source city in **Mumbai** highest revenue give that.
+- Class vs economy class tickets highly ticket sale that, business class ticket low sale.but, business class highest revenue give it.
 - **Kolkata to chennai** flight traveling duration **14.8 hours** in highest duration find it.
 
 ## ⚙️ How to Use
